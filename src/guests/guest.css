@@ -1,0 +1,13 @@
+button {
+  background-color: rgb(160, 149, 157);
+}
+
+button:hover {
+  background-color: rgb(67, 67, 69);
+  color: white;
+  font-style: italic;
+}
+
+.selction {
+  text-align: center;
+}
